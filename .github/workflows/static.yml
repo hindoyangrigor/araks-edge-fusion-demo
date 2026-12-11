@@ -1,0 +1,24 @@
+name: Publish ARAKS demo
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: github-pages
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - name: Extract public demo
+        run: unzip -q ARAKS_EDGE_FUSION_GITHUB_PORTFOLIO.zip -d _site
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site/araks-edge-fusion-demo
+      - uses: actions/deploy-pages@v5
