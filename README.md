@@ -21,3 +21,5 @@ Public depth aggregates orders by price. Attribution and lifecycle flags describ
 The working copy retains the original inline stylesheet and embedded worker byte for byte. Interface translations preserve the controls and research model. Publishing the standalone HTML also exposes its embedded research source. The existing GitHub Pages deployment path is used when a release is approved.
 
 **Author** Grigor Hindoyan. No open-source license is granted.
+
+© 2026 Grigor Hindoyan. All rights reserved.
