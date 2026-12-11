@@ -1,4 +1,4 @@
-name: Publish ARAKS demo
+name: Publish ARAKS PHASE0
 on:
   push:
     branches: [main]
@@ -16,9 +16,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
-      - name: Extract public demo
-        run: unzip -q ARAKS_EDGE_FUSION_GITHUB_PORTFOLIO.zip -d _site
+      - name: Stage standalone terminal
+        run: |
+          mkdir _site
+          cp index.html _site/index.html
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: _site/araks-edge-fusion-demo
+          path: _site
       - uses: actions/deploy-pages@v5
